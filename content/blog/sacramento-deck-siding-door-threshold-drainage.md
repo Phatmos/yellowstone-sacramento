@@ -80,6 +80,8 @@ Ask for a section drawing that shows:
 - Screen track and door operation
 - Flashing connection to the wall WRB
 
+A section drawing resolves the vertical relationship, but the plan view still needs to show the clear landing, active door panel, stairs, rails and furniture. Use the companion [Sacramento deck layout around a sliding patio door guide](/blog/sacramento-deck-layout-sliding-patio-door/) to keep the everyday walking route from becoming an afterthought.
+
 A low-profile or recessed sill may have different exposure and installation limits from a standard sill. Compare the manufacturer's documents rather than assuming “flush” means watertight. The [Sacramento patio-door layout and threshold guide](/blog/sacramento-sliding-patio-door-panel-layout-threshold/) covers those choices, while the [track and leak checklist](/blog/sacramento-sliding-patio-door-track-leaks/) helps separate debris, roller and drainage observations.
 
 ## Give roof runoff and irrigation another destination
