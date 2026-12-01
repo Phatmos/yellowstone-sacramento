@@ -17,6 +17,8 @@ For Sacramento homeowners, the fairest comparison is not automatically the lowes
 
 The estimate should identify which walls or elevations are included and what is excluded. Ask whether the measurement covers only the siding field or also gables, dormers, bump-outs, soffits and other detailed areas.
 
+If the damage appears limited to one side, compare a localized repair, one complete elevation and broader replacement before assuming either a small patch or a whole-house scope. The [Sacramento one-elevation-versus-whole-house siding guide](/blog/sacramento-one-siding-elevation-vs-whole-house/) explains how material matching, termination points and repeated wall defects change that decision.
+
 A complete starting description should include:
 
 - The included elevations or wall areas
