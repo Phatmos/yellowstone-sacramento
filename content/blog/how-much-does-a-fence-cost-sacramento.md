@@ -87,6 +87,8 @@ Fence posts require digging. The estimate should identify who starts the public 
 
 For addresses within the City of Sacramento, the City's current [required-permits guidance](https://www.cityofsacramento.gov/community-development/building/permit-services/required-permits) lists fences not over seven feet among work that can be exempt from a building permit, but it also states that all proposed fencing remains subject to Planning Division approval and applicable standards. That is not a blanket approval for every location or design. Corner visibility, front or street-side yards, pools, easements, historic or design-review areas and HOA rules can change the review. Verify the exact address and layout before ordering material.
 
+Before finalizing post and gate locations, use the [Sacramento fence planning guide for utilities, meters and easements](/blog/sacramento-fence-utilities-meters-planning/) to separate the public locate process from private-line, equipment-access and recorded-easement checks.
+
 ## 8. What a complete privacy-fence estimate should show
 
 Use this comparison checklist:
