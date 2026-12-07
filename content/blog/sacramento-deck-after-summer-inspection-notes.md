@@ -11,6 +11,8 @@ excerpt: "Before Sacramento's rainy season, document deck movement, drainage, bo
 
 **A useful after-summer deck inspection produces a short, dated record, not a guess about whether the whole deck needs replacing.** Photograph the deck from all sides, then capture close-ups of changes in the boards, railings, stairs, supports, drainage and connection to the house. Note which areas move or stay damp and when you noticed them. If a railing, stair or support feels unstable, stop using that part of the deck and arrange a professional assessment.
 
+Keep this baseline for comparison after the weather changes. Once the first sustained rain has passed, use the [Sacramento post-storm deck inspection checklist](/blog/sacramento-deck-inspection-after-first-storms/) to document ponding, runoff, erosion and movement that may not appear during dry weather.
+
 Sacramento's long, sunny outdoor season can leave finishes faded and exposed details easy to overlook. A late-September walk-through is a practical moment to record conditions before wetter weather changes the picture. It is not a substitute for a structural inspection, and a photo cannot prove that concealed framing is sound.
 
 ## Start with a simple photo map
