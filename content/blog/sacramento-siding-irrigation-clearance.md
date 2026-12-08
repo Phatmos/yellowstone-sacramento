@@ -15,6 +15,8 @@ Sacramento's dry season does not mean the bottom of a wall stays dry. A misdirec
 
 Walk the perimeter while the irrigation runs. Photograph spray striking siding, window trim, fence posts and door thresholds. Look for dark staining, swollen edges, peeling paint and vegetation pressed against the wall. Turn off or redirect any sprinkler that sprays the house before a new finish is installed.
 
+If moisture also appears after rain or inside the home, use the [Sacramento siding leak water-path checklist](/blog/sacramento-siding-leak-water-path-diagnosis/) to compare the trigger and trace openings above the visible symptom before blaming the panel.
+
 ## What the installer should inspect
 
 ### Bottom edges and ground clearance
