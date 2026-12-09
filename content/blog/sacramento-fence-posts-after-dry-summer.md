@@ -35,6 +35,8 @@ Photograph gaps at the base with a ruler for scale. Note whether the ground is l
 
 A contractor should evaluate the complete load path: post, concrete, surrounding soil, rails, panel weight and wind exposure. The goal is to explain why the section moved and what keeps it from moving again.
 
+If replacement is planned, use the [Sacramento fence wind-exposure guide](/blog/sacramento-fence-wind-exposure-post-panel-design/) to coordinate panel openness, height, post spacing, corners and gates before selecting the new post system.
+
 ## Check wood at the ground line for decay
 
 Wood posts often look better above grade than at the transition where moisture, soil and debris collect. Look for darkened or soft areas, splitting, fungal growth, missing fibers and a post that narrows where it meets concrete. Examine all accessible sides; a sound face does not prove the hidden side is intact.
