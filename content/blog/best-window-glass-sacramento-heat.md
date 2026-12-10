@@ -24,6 +24,8 @@ Write down the hours when discomfort begins and ends. Then compare that timeline
 - Fog trapped between panes points to an insulated-glass seal problem; warm glass during direct sun does not prove that a seal has failed.
 - Water staining, soft trim or recurring wetness requires a water-entry assessment before a replacement scope is selected.
 
+If moisture appears mainly after cool nights, use the [Sacramento morning window-condensation checklist](/blog/sacramento-window-condensation-seal-failure/) to identify whether it is on the indoor surface, outdoors or trapped between panes before comparing replacement glass.
+
 Use a simple thermometer to compare the affected room with another room under similar indoor conditions. Surface-temperature readings can support an inspection, but they do not measure the complete heat load or identify the cause by themselves.
 
 For a west-facing opening, our [Sacramento shade-first window test](/blog/west-facing-windows-sacramento-shade-first/) provides a three-day comparison method. It is deliberately more specific than this guide: that article diagnoses low-angle afternoon exposure, while this page helps select a glass-and-shade strategy after the problem is defined.
