@@ -41,6 +41,8 @@ Sweep patios rather than washing debris into the gutter; Sacramento's [stormwate
 
 Do not solve a drainage observation by randomly adding soil against siding or extending a pipe across a walkway. Changes should preserve required clearances, safe circulation and a reliable discharge route.
 
+For a dedicated sequence from roof discharge to grade, hardscape and the wall base, use our [Sacramento house-perimeter water-management guide](/blog/sacramento-house-perimeter-water-management/).
+
 ## 3. Read siding and trim patterns, not just color
 
 Stand back first. Compare broad color change with localized peeling, blistering, swelling, open joints or staining below windows and roof transitions. Uniform sun exposure is a different pattern from damage concentrated beside a sprinkler or downspout.
