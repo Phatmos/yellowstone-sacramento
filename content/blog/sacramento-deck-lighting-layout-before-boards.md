@@ -98,6 +98,8 @@ Route the lead before rail hardware occupies the post. Mark bracket and bolt zon
 
 Set the vertical and horizontal pattern from the final stair geometry. Rough-in is usually easier before treads, riser fascia and stringer trim close the cavity. Test the view from the top and bottom landing to catch direct glare.
 
+After installation, evaluate the same stair in actual wet-weather conditions. Water, debris, a worn tread surface and direct glare can change how clearly each nosing reads at night. Use the companion [wet-weather deck-stair traction and lighting checklist](/blog/sacramento-deck-stair-traction-lighting-wet-weather/) to separate a cleaning or drainage issue from a surface, fixture or structural concern.
+
 ## Test before covering the work
 
 Photograph every cable run with a tape measure or framing reference visible. Label branches at the transformer and accessible splitters. Then connect and test the system in the sequence required by the manufacturer before decking, fascia or skirting hides it.
