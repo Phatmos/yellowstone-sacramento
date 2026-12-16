@@ -62,6 +62,8 @@ Do not assume that adding a second layer automatically improves performance. Mul
 
 Many leaks blamed on siding begin around openings. The WRB and window flashing should work together so water is directed over lower layers, not behind them.
 
+Before siding conceals that work, use the [Sacramento house-wrap lap and opening-integration checklist](/blog/sacramento-house-wrap-laps-opening-flashing/) to photograph field seams and verify how sill, jamb and head layers connect to the wall drainage plane.
+
 A siding quote should identify how the contractor will handle:
 
 - Head flashing or drip caps
