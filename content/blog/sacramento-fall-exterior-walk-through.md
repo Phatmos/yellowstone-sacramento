@@ -13,6 +13,8 @@ Before Sacramento's wetter months, take one slow lap around the property and cre
 
 The purpose is not to produce a do-it-yourself structural verdict. A good fall walk-through identifies changes, connects related observations and gives the right contractor a useful starting point.
 
+If heavy rain or wind has already passed, switch from seasonal baseline work to the [Sacramento post-storm exterior inspection checklist](/blog/sacramento-exterior-storm-inspection-checklist/) so immediate hazards, damage documentation and cross-assembly triage come first.
+
 ## Prepare a simple exterior map
 
 Use a phone note or a printed sketch with the street side marked. Label each wall north, south, east or west if you know the orientation; otherwise use front, back, left and right. Record the date and whether the irrigation recently ran.
@@ -40,8 +42,6 @@ Walk the house perimeter and look for low spots, soil washed away beneath an out
 Sweep patios rather than washing debris into the gutter; Sacramento's [stormwater pollution guidance](https://www.cityofsacramento.gov/utilities/stormwater-quality/pollution-solutions) explains that material entering the storm-drain system can reach waterways untreated.
 
 Do not solve a drainage observation by randomly adding soil against siding or extending a pipe across a walkway. Changes should preserve required clearances, safe circulation and a reliable discharge route.
-
-For a dedicated sequence from roof discharge to grade, hardscape and the wall base, use our [Sacramento house-perimeter water-management guide](/blog/sacramento-house-perimeter-water-management/).
 
 ## 3. Read siding and trim patterns, not just color
 
