@@ -14,6 +14,8 @@ excerpt: "Plan Sacramento deck footings around tree roots, irrigation, utilities
 
 For a Sacramento backyard with mature landscaping or finished hardscape, the safe sequence is: document the site, establish the structural grid, identify conflicts, involve the appropriate designer or arborist, revise the plan where necessary, obtain required approval and only then excavate.
 
+Before that footing grid is finalized, use the [Sacramento deck permit-plan measurement guide](/blog/deck-building-permit-sacramento-ca/) to record the full footprint, elevations, openings, access and site-plan constraints in one coordinated set.
+
 ## Start with the load path, not the easiest place to dig
 
 A footing is one part of the deck's load path. Decking transfers load to joists, joists to beams, beams to posts and posts to footings and supporting soil. If a footing moves to avoid a root or patio edge, the beam and post layout may need to change with it.
