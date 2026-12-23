@@ -49,6 +49,8 @@ Older painted layers require special planning. EPA guidance says paid renovation
 
 The proposal should identify who handles testing, containment, cleanup and required documentation when the home's age and existing layers make that relevant. Do not treat lead-safe practices as an optional cleanup upgrade.
 
+For a project-specific checklist covering building age, concealed painted layers, testing decisions, RRP responsibilities and California lead-related construction distinctions, use the [Sacramento siding replacement and lead-painted surface planning guide](/blog/sacramento-siding-replacement-lead-painted-surfaces/).
+
 ## 2. Sheathing inspection and concealed repairs
 
 Sheathing is the panel layer attached to the framing behind the siding assembly. It provides a substrate and can contribute to wall bracing, but it may be hidden until demolition.
