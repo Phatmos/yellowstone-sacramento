@@ -9,6 +9,8 @@ imageAlt: "Straight redwood privacy fence shared by two Sacramento backyards"
 excerpt: "Before replacing a shared fence, confirm the boundary, access, design and written scope. This Sacramento checklist helps prevent expensive surprises."
 ---
 
+If the shared run turns toward a sidewalk or driveway, check the [Sacramento corner-lot fence layout guide](/blog/sacramento-corner-lot-fence-layout/) before carrying the same height and solid panels to the street.
+
 ## The old fence is not automatically the legal boundary
 
 An existing fence may have been placed for convenience, shifted during earlier work or built without a current survey. A contractor can measure and build a fence, but does not establish a legal property line. If location is uncertain or disputed, resolve it with appropriate title records and a qualified survey professional before demolition.
