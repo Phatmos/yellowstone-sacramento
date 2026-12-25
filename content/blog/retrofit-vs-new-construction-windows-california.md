@@ -18,6 +18,8 @@ Neither method is automatically the “premium” choice. An insert can be appro
 
 Before comparing totals, make each proposal identify the installation method and the exact materials that remain.
 
+For an older house with potentially original windows, use the [Sacramento older-home window planning guide](/blog/older-home-window-replacement-sacramento/) to check historic status and decide what is worth retaining before choosing an installation method.
+
 ## Insert, retrofit and full-frame are scope terms—not complete specifications
 
 Contractors and manufacturers do not always use the same vocabulary. “Insert,” “pocket” and “retrofit” can describe a replacement fitted within parts of the existing assembly. “Full-frame,” “new-construction style,” “flanged” or “fin installation” can describe a unit installed after more of the old frame is removed.
