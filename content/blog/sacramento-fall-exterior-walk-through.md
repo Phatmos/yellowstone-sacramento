@@ -1,19 +1,22 @@
 ---
-title: "Sacramento Fall Exterior Walk-Through: A Practical Homeowner Checklist"
+title: "Sacramento Exterior Walk-Through: What to Maintain, Repair or Replace"
 slug: "sacramento-fall-exterior-walk-through"
 date: "2026-10-02T15:00:00.000Z"
 author: "Yellowstone Renovation"
 category: "Home Improvement"
 image: "/images/sacramento-fall-exterior-walk-through.webp"
 imageAlt: "Editorial image of a Sacramento homeowner documenting siding, windows, deck, fence and drainage during a fall exterior walk-through"
-excerpt: "Before seasonal rain, document drainage, siding, windows, deck and fence conditions in one safe Sacramento exterior walk-through—without turning observations into unsupported diagnoses."
+seoTitle: "Sacramento Exterior Maintenance: Repair or Replace?"
+excerpt: "Use a Sacramento exterior walk-through to prioritize drainage, siding, windows, decks and fences, and decide what to maintain, repair or replace."
 ---
 
-Before Sacramento's wetter months, take one slow lap around the property and create a dated record of **water paths, exterior openings, siding, deck and fence conditions**. Start at the roofline from the ground, follow each downspout to its discharge point, then inspect walls and openings before finishing with walking surfaces and the fence. Photograph a concern in context and close-up, but do not climb, open walls or test an unstable component.
+Before seasonal rain or during a year-end review, take one slow lap around the property and create a dated record of **water paths, exterior openings, siding, deck and fence conditions**. Start at the roofline from the ground, follow each downspout to its discharge point, then inspect walls and openings before finishing with walking surfaces and the fence. Photograph a concern in context and close-up, but do not climb, open walls or test an unstable component.
 
 The purpose is not to produce a do-it-yourself structural verdict. A good fall walk-through identifies changes, connects related observations and gives the right contractor a useful starting point.
 
 If heavy rain or wind has already passed, switch from seasonal baseline work to the [Sacramento post-storm exterior inspection checklist](/blog/sacramento-exterior-storm-inspection-checklist/) so immediate hazards, damage documentation and cross-assembly triage come first.
+
+*Updated December 28, 2026, with a year-end guide to prioritizing maintenance and repairs.*
 
 ## Prepare a simple exterior map
 
@@ -103,6 +106,26 @@ When symptoms cross systems, start with the water path and the affected assembly
 If the walk-through points to work on more than one assembly, use the [Sacramento deck, siding and window project sequence](/blog/sacramento-deck-siding-window-project-sequence/) to decide which transitions must be designed, exposed and inspected before finishes are installed.
 
 If work will continue into the rainy season, add a written [Sacramento exterior-remodel rain plan](/blog/sacramento-exterior-remodel-rain-plan/) covering open-wall limits, temporary protection, material storage, stop-work decisions and the after-rain restart inspection.
+
+## At year-end, decide what actually needs work
+
+Compare today's photos with the ones from your fall walk-through. Use the same angles so you can tell whether a stain spread, a gate dropped or a joint opened. Mark each item **maintain, investigate, repair or consider replacement**. Start with safety and active water entry, then address the source of repeat wetting before budgeting for new materials.
+
+### Maintain sound material
+
+A deck with even fading but no known movement, softness or failing connections is a candidate for a closer look at its finish, not automatic replacement. Check the manufacturer's maintenance guidance before cleaning or recoating. For a window or sliding patio door that otherwise works normally, note accessible debris and follow the product instructions for routine cleaning. Do not fill a drainage opening with sealant just because it looks like a gap.
+
+### Investigate recurring moisture before quoting a repair
+
+Take one downspout and the adjacent wall as a pair. If splash marks keep coming back at the siding base, record where the downspout ends, whether irrigation reaches the same wall and how long water stays there. A contractor can use that record to investigate the [house perimeter drainage path](/blog/sacramento-house-perimeter-water-management/). Replacing the stained board alone leaves the next wetting cycle unchanged if the water source is still there. The [City of Sacramento's storm preparation guidance](https://www.cityofsacramento.gov/utilities/flood-preparedness/how-to-prepare-for-flood/storm-preparedness) is a separate resource for preparing for heavy rain and high winds.
+
+### Ask for a repair scope before approving a larger replacement
+
+A dragging gate may need hardware adjustment, but a moving post or several leaning sections call for an assessment of the supports. For a deck, distinguish a single worn board from movement at stairs, guards or framing; keep people off an unstable area until it is assessed. Around windows, record whether moisture is on the room-side glass, appears between panes or stains the surrounding wall. Those observations point to different investigations, not necessarily the same replacement.
+
+Ask the estimator to show the affected area, explain why adjacent material can stay or cannot be retained, and give you a repair option when it can address the underlying problem. If damage is widespread or adjoining material will not support a lasting connection, ask what a partial replacement would leave unresolved. Have the bid state what will be documented and approved if concealed damage is found.
+
+For next year's records, save the original photos, the completed scope and one follow-up photo after comparable rain or normal use. You will have a better basis for deciding whether a repair worked than a note that simply says “fixed.”
 
 ## Turn the walk-through into a useful estimate
 

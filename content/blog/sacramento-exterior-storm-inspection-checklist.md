@@ -16,6 +16,8 @@ This checklist is for a normal homeowner walk-around after heavy rain or wind. I
 
 *The image above is an original editorial visualization, not a Yellowstone Renovation customer-project photograph.*
 
+Once immediate hazards and active damage are addressed, use the [Sacramento exterior maintenance and repair checklist](/blog/sacramento-fall-exterior-walk-through/) to decide what needs follow-up and what can be monitored before replacing anything.
+
 ## Start with a safety perimeter
 
 Walk the property boundary from a safe location before approaching the house. Sacramento's winter-weather guidance says storms can bring heavy rain, strong winds, fallen trees and localized flooding. It tells residents to stay away from downed power lines and closed roads, and to call 911 first for a downed power line. The City directs nonemergency reports such as blocked storm drains, flooded streets and damaged public trees to 311.
