@@ -14,6 +14,8 @@ excerpt: "Plan the landing zone, traffic path, stairs, railing, furniture and fi
 
 This guide focuses on circulation and usable layout. For water-control details at the same intersection, use the separate [Sacramento deck, siding and door-threshold drainage guide](/blog/sacramento-deck-siding-door-threshold-drainage/). For selecting the door itself, see the guide to [sliding patio-door panel layouts and thresholds](/blog/sacramento-sliding-patio-door-panel-layout-threshold/).
 
+If the doorway sits in a tight strip of yard, use the [narrow Sacramento backyard deck layout guide](/blog/small-deck-ideas/) to test furniture, gate access and the walking route before committing to the deck edge.
+
 ## Record how the patio door actually operates
 
 A wide glass opening does not reveal the walking path. A two-panel slider typically has one operating panel; larger configurations may have one moving panel, center-opening panels or another manufacturer-specific arrangement. The deck plan should mark:
