@@ -14,6 +14,8 @@ excerpt: "Compare physical siding samples on both west- and south-facing walls b
 
 This is a selection process, not a promise that one color or exposure will perform better on every product. Confirm the exact manufacturer, product line, texture, finish and locally available color before the order is released.
 
+If you are working with a mid-century exterior, [choose which siding profiles and material transitions to keep](/blog/mid-century-home-siding-sacramento/) before comparing colors. The pattern of the wall matters as much as the shade.
+
 ## Why the same sample changes around the house
 
 Exterior color is viewed through changing light. A west-facing wall can receive strong, low-angle light late in the day, while a south-facing wall generally experiences a longer period of direct daylight. Roof overhangs, trees, neighboring buildings and reflected light can create additional differences within one elevation.
