@@ -13,6 +13,8 @@ excerpt: "A dragging gate may need hinge work, a stronger frame or a new post. L
 
 When a gate rubs the ground or misses its latch, replacing the latch alone may hide the problem for a few weeks. Close the gate slowly and look at the gaps on the hinge and latch sides. Check whether the gate is out of square, the hinge screws move, or the entire post leans. Those observations determine whether a repair will last.
 
+If the gate also keeps a dog in the yard, use the [pet-friendly fence layout guide](/blog/dog-friendly-fence-design-sacramento/) to check the opening under the gate and how the latch engages before putting the gate back into daily use.
+
 ## Four common places to inspect
 
 ### The hinge post
