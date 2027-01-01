@@ -16,6 +16,8 @@ This diagnostic guide is deliberately separate from our article on [condensation
 
 *The image above is an original editorial illustration of a diagnostic method, not a Yellowstone Renovation completed-project photograph.*
 
+For intentional ventilation rather than an unwanted draft, see the [Sacramento screened-window airflow guide](/blog/window-screens-ventilation-sacramento-heat/) before comparing replacement operating styles.
+
 ## First, confirm that the sensation is moving air
 
 A cool or warm sensation beside glass is not automatically a leak. Glass can create a descending convection current on a cold day or radiate heat toward the room after strong sun exposure. A supply register, ceiling fan or leaky wall outlet can also move air near the window.
